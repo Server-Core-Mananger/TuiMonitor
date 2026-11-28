@@ -1,14 +1,12 @@
 <div align="center">
-
-# TuiMonitor
-
-**`scm-top`：Server Core 上的进程与资源监控，纯 PowerShell，一条命令直接跑。**
-
-<a href="https://github.com/Server-Core-Mananger/TuiMonitor/stargazers"><img src="https://img.shields.io/github/stars/Server-Core-Mananger/TuiMonitor?style=flat-square&color=e3b341" alt="stars"></a>
-<img src="https://img.shields.io/badge/language-PowerShell%205.1-5391fe?style=flat-square" alt="powershell">
-<img src="https://img.shields.io/badge/dependencies-0-2ea043?style=flat-square" alt="zero deps">
-<img src="https://img.shields.io/badge/platform-Windows%20Server%202008%20R2%2B-0078d4?style=flat-square" alt="platform">
-
+  <h1>TuiMonitor</h1>
+  <p><strong><code>scm-top</code>：Server Core 上的进程与资源监控，纯 PowerShell，一条命令直接跑。</strong></p>
+  <p>
+    <a href="https://github.com/Server-Core-Mananger/TuiMonitor/stargazers"><img src="https://img.shields.io/github/stars/Server-Core-Mananger/TuiMonitor?style=flat-square&color=e3b341" alt="stars"></a>
+    <img src="https://img.shields.io/badge/language-PowerShell%205.1-5391fe?style=flat-square" alt="powershell">
+    <img src="https://img.shields.io/badge/dependencies-0-2ea043?style=flat-square" alt="zero deps">
+    <img src="https://img.shields.io/badge/platform-Windows%20Server%202008%20R2%2B-0078d4?style=flat-square" alt="platform">
+  </p>
 </div>
 
 ## 是什么
